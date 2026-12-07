@@ -1,16 +1,16 @@
 doctype html
-html(lang="en")
+html(lang="Sv")
   head
     meta(charset="UTF-8")
     meta(name="viewport", content="width=device-width, initial-scale=1.0")
     title Document
   body 
-    if usermame 
+    if username 
       p Hej #{username}
-      a(href="/logout") Loga ut 
+      a(href="/logout") Logga ut 
     else 
       form(action="/hello" method="POST") 
         label(for="username") Ditt Namn: 
-        input(type="text", id="username", requierd)
+        input(type="text", name ="username", id="username")
         button(type="submit") Spara
-        
+      
